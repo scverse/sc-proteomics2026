@@ -5,4 +5,4 @@
 
 ## Data required (NOT included - too large; download from the corresponding publication)
 - `Protein_scSiS_ultra1+ultra2_Filtered.parquet` - FUCCI-sorted single cells, DIA-NN output.
-  Notebook: set `dir_scp` to its folder. R script: place it in `literature_marker/data/` and run from `cell_cycle/`.
+  Notebook: set `dir_scp` to its folder.
