@@ -1,0 +1,8 @@
+model,balanced accuracy,macro-F1,S recall,notebook,note
+V1 dense MLP,0.82,0.808,0.54,classifier.ipynb,"dataset-specific reference; 80 fixed epochs, no validation split"
+V2 protein-set,0.657,0.65,0.46,classifier_v2,same split; a fixed-width MLP in the same notebook: 0.834
+V3 polarity pooling,0.502,0.501,0.5,classifier_v3,
+V4 S-aware hierarchy,0.654,0.65,0.46,classifier_v4,flat V2-style model in the same notebook: 0.574
+V5 multitask,0.741,0.735,0.58,classifier_v5_multitask,"pseudo-time R² 0.46, MAE 0.15"
+V5.1 swept,0.711,0.704,0.5,classifier_v5_1,the default V5 configuration won the sweep
+V6 kNN on V4 encoder,0.6,0.597,0.42,classifier_v6_knn,pseudo-time R² 0.50

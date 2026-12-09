@@ -1,0 +1,20 @@
+Gene	Found_in	Phase_Kelly	Phase_Brunner_Aviner	Phase_Lane	Published_label_Kelly	Published_label_Brunner_Aviner	Published_label_Lane
+AURKA	Kelly; Brunner + Aviner	G2/M	G2/M		Late interphase → mitosis peak	R02: Mitosis	
+BUB1B	Kelly; Brunner + Aviner	G2/M	G2/M		Mitosis-associated; early degradation wave	R02: Mitosis	
+CCNA2	Kelly; Brunner + Aviner	G2/M	G2		Mitosis-associated; early degradation wave	R02: late S	
+CCNB1	Kelly; Brunner + Aviner; Lane	G2/M	G2/M	G2/M	Mitosis-associated; early degradation wave	R02: G2/M	G1 → S
+CCNB2	Kelly; Brunner + Aviner	G2/M	G2/M		Mitosis-associated; early degradation wave	R02: Mitosis	
+CDC20	Kelly; Brunner + Aviner	G2/M	G2/M		Mitosis-associated; early degradation wave	R02: Mitosis	
+CKAP5	Kelly; Brunner + Aviner	G2/M	G2/M		Late interphase → mitosis peak	R01: G2/M	
+GMNN	Kelly; Brunner + Aviner; Lane	G2	S	S	Late S / G2 peak (P6–P8)	R02: S	
+HNRNPA1	Brunner + Aviner; Lane		G1	G1		R01: G1	G1 → S
+KIF11	Kelly; Brunner + Aviner	G2/M	G2/M		Late interphase → mitosis peak	R02: Mitosis	
+MARCKS	Kelly; Brunner + Aviner	G1	G1		Interphase / G0–G1 enriched	R01: G1	
+NOLC1	Kelly; Brunner + Aviner	G1	S		Interphase / G0–G1 enriched	R01: S	
+PLK1	Kelly; Brunner + Aviner	G2/M	G2/M		Late interphase → mitosis peak	R02: Mitosis	
+RRM2	Kelly; Lane	G2		S	Late S / G2 peak (P6–P8)		G1 → S
+SLBP	Kelly; Lane	G1/S		S	Late G1 / S peak		
+SRSF6	Kelly; Lane	G1		G1/S	Interphase / G0–G1 enriched		G1 → S
+TOP2A	Kelly; Brunner + Aviner	G2/M	G2/M		Late interphase → mitosis peak	R01: G2/M	
+TRIM28	Kelly; Brunner + Aviner	G2	G1		Late S / G2 peak (P6–P8)	R01: G1	
+UBE2C	Kelly; Brunner + Aviner	G2/M	G2/M		Late interphase → mitosis peak	R02: Mitosis	
