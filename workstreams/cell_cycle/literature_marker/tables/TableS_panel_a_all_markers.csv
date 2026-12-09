@@ -1,0 +1,154 @@
+"gene","marker_as_listed","resource","resource_id","phase","n_resources","shared"
+"AURKA","AURKA","Brunner + Aviner (pooled)","R01+R02","G2/M",2,TRUE
+"AURKA","AURKA","Kelly","R03","G2/M",2,TRUE
+"BUB1B","BUB1B","Brunner + Aviner (pooled)","R01+R02","G2/M",2,TRUE
+"BUB1B","BUB1B","Kelly","R03","G2/M",2,TRUE
+"CCNA2","CCNA2","Brunner + Aviner (pooled)","R01+R02","G2",2,TRUE
+"CCNA2","CCNA2","Kelly","R03","G2/M",2,TRUE
+"CCNB1","CCNB1","Brunner + Aviner (pooled)","R01+R02","G2/M",3,TRUE
+"CCNB1","CCNB1","Kelly","R03","G2/M",3,TRUE
+"CCNB1","CCNB1","Lane","R15","G2/M",3,TRUE
+"CCNB2","CCNB2","Brunner + Aviner (pooled)","R01+R02","G2/M",2,TRUE
+"CCNB2","CCNB2","Kelly","R03","G2/M",2,TRUE
+"CDC20","CDC20","Brunner + Aviner (pooled)","R01+R02","G2/M",2,TRUE
+"CDC20","CDC20","Kelly","R03","G2/M",2,TRUE
+"CKAP5","CKAP5","Brunner + Aviner (pooled)","R01+R02","G2/M",2,TRUE
+"CKAP5","CKAP5","Kelly","R03","G2/M",2,TRUE
+"GMNN","GMNN","Brunner + Aviner (pooled)","R01+R02","S",3,TRUE
+"GMNN","GMNN","Kelly","R03","G2",3,TRUE
+"GMNN","GMNN","Lane","R15","S",3,TRUE
+"HNRNPA1","HNRNPA1","Brunner + Aviner (pooled)","R01+R02","G1",2,TRUE
+"HNRNPA1","HNRNPA1","Lane","R15","G1",2,TRUE
+"KIF11","KIF11","Brunner + Aviner (pooled)","R01+R02","G2/M",2,TRUE
+"KIF11","KIF11","Kelly","R03","G2/M",2,TRUE
+"MARCKS","MARCKS","Brunner + Aviner (pooled)","R01+R02","G1",2,TRUE
+"MARCKS","MARCKS","Kelly","R03","G1",2,TRUE
+"NOLC1","NOLC1","Brunner + Aviner (pooled)","R01+R02","S",2,TRUE
+"NOLC1","NOLC1","Kelly","R03","G1",2,TRUE
+"PLK1","PLK1","Brunner + Aviner (pooled)","R01+R02","G2/M",2,TRUE
+"PLK1","PLK1","Kelly","R03","G2/M",2,TRUE
+"RRM2","RRM2","Kelly","R03","G2",2,TRUE
+"RRM2","RRM2","Lane","R15","S",2,TRUE
+"SLBP","SLBP","Kelly","R03","G1/S",2,TRUE
+"SLBP","SLBP","Lane","R15","S",2,TRUE
+"SRSF6","SRSF6","Kelly","R03","G1",2,TRUE
+"SRSF6","SRSF6","Lane","R15","G1/S",2,TRUE
+"TOP2A","TOP2A","Brunner + Aviner (pooled)","R01+R02","G2/M",2,TRUE
+"TOP2A","TOP2A","Kelly","R03","G2/M",2,TRUE
+"TRIM28","TRIM28","Brunner + Aviner (pooled)","R01+R02","G1",2,TRUE
+"TRIM28","TRIM28","Kelly","R03","G2",2,TRUE
+"UBE2C","UBE2C","Brunner + Aviner (pooled)","R01+R02","G2/M",2,TRUE
+"UBE2C","UBE2C","Kelly","R03","G2/M",2,TRUE
+"AARS1","AARS","Brunner + Aviner (pooled)","R01+R02","G2/M",1,FALSE
+"ALPI","ALPI","Lane","R15","G1/S",1,FALSE
+"ANP32A","ANP32A","Brunner + Aviner (pooled)","R01+R02","G2/M",1,FALSE
+"ANP32B","ANP32B","Brunner + Aviner (pooled)","R01+R02","S",1,FALSE
+"ARMC1","ARMC1","Kelly","R03","G2/M",1,FALSE
+"ATAD2","ATAD2","Kelly","R03","S",1,FALSE
+"ATM","ATM","Kelly","R03","G1/S",1,FALSE
+"ATP2A2","ATP2A2","Brunner + Aviner (pooled)","R01+R02","S",1,FALSE
+"AURKB","AURKB","Kelly","R03","G2/M",1,FALSE
+"BIRC5","BIRC5","Kelly","R03","G2/M",1,FALSE
+"BUB1","BUB1","Kelly","R03","G2/M",1,FALSE
+"CANX","CANX","Brunner + Aviner (pooled)","R01+R02","S",1,FALSE
+"CCDC6","CCDC6","Kelly","R03","G1",1,FALSE
+"CCN1","CCN1","Lane","R15","G1/S",1,FALSE
+"CD44","CD44","Brunner + Aviner (pooled)","R01+R02","G1",1,FALSE
+"CDC6","CDC6","Lane","R15","S",1,FALSE
+"CDCA3","CDCA3","Kelly","R03","G2/M",1,FALSE
+"CDCA5","CDCA5","Kelly","R03","G2",1,FALSE
+"CDCA8","CDCA8","Kelly","R03","G2/M",1,FALSE
+"CDKN2A","CDKN2A","Lane","R15","G1/S",1,FALSE
+"CDT1","CDT1","Lane","R15","G1",1,FALSE
+"CENPE","CENPE","Kelly","R03","G2/M",1,FALSE
+"CENPU","CENPU","Kelly","R03","G1/S",1,FALSE
+"CEP89","CEP89","Kelly","R03","G1",1,FALSE
+"CHAF1B","CHAF1B","Kelly","R03","G1/S",1,FALSE
+"CHCHD3","CHCHD3","Brunner + Aviner (pooled)","R01+R02","G1",1,FALSE
+"CKAP2","CKAP2","Kelly","R03","G2/M",1,FALSE
+"CKB","CKB","Brunner + Aviner (pooled)","R01+R02","S",1,FALSE
+"CLEC16A","CLEC16A","Kelly","R03","G2/M",1,FALSE
+"CLU","CLU","Lane","R15","G1/S",1,FALSE
+"CYB5R3","CYB5R3","Brunner + Aviner (pooled)","R01+R02","S",1,FALSE
+"DBNL","DBNL","Kelly","R03","G1",1,FALSE
+"DLGAP5","DLGAP5","Kelly","R03","G2/M",1,FALSE
+"ECT2","ECT2","Kelly","R03","G2/M",1,FALSE
+"EIF3D","EIF3D","Brunner + Aviner (pooled)","R01+R02","G2/M",1,FALSE
+"EIF5B","EIF5B","Brunner + Aviner (pooled)","R01+R02","G2/M",1,FALSE
+"ELAVL1","ELAVL1","Lane","R15","G1/S",1,FALSE
+"ESCO2","ESCO2","Kelly","R03","G1/S",1,FALSE
+"EXO1","EXO1","Kelly","R03","G2",1,FALSE
+"FAM111B","FAM111B","Kelly","R03","G1/S",1,FALSE
+"FAM83D","FAM83D","Kelly","R03","G2/M",1,FALSE
+"FASN","FASN","Brunner + Aviner (pooled)","R01+R02","G2/M",1,FALSE
+"GTSE1","GTSE1","Kelly","R03","G2/M",1,FALSE
+"H1-4","HIST1H1E","Brunner + Aviner (pooled)","R01+R02","G1",1,FALSE
+"HMGB1","HMGB1","Brunner + Aviner (pooled)","R01+R02","G2/M",1,FALSE
+"HMMR","HMMR","Kelly","R03","G2/M",1,FALSE
+"HNRNPL","HNRNPL","Lane","R15","G1",1,FALSE
+"HNRNPU","HNRNPU","Lane","R15","G1/S",1,FALSE
+"IDH1","IDH1","Brunner + Aviner (pooled)","R01+R02","M/G1",1,FALSE
+"INCENP","INCENP","Kelly","R03","G2/M",1,FALSE
+"KIF18B","KIF18B","Kelly","R03","G2/M",1,FALSE
+"KIF20A","KIF20A","Kelly","R03","G2/M",1,FALSE
+"KIF20B","KIF20B","Kelly","R03","G2/M",1,FALSE
+"KIF22","KIF22","Kelly","R03","G2/M",1,FALSE
+"KIF23","KIF23","Kelly","R03","G2/M",1,FALSE
+"KIF2C","KIF2C","Kelly","R03","G2/M",1,FALSE
+"KIFC1","KIFC1","Kelly","R03","G2/M",1,FALSE
+"KPNA2","KPNA2","Brunner + Aviner (pooled)","R01+R02","G2/M",1,FALSE
+"KRT1","KRT1","Brunner + Aviner (pooled)","R01+R02","G1",1,FALSE
+"KRT18","KRT18","Brunner + Aviner (pooled)","R01+R02","G1",1,FALSE
+"LETM1","LETM1","Brunner + Aviner (pooled)","R01+R02","S",1,FALSE
+"LMNA","LMNA","Lane","R15",NA,1,FALSE
+"LUC7L2","LUC7L2","Brunner + Aviner (pooled)","R01+R02","G2/M",1,FALSE
+"MARCKSL1","MARCKSL1","Lane","R15","S",1,FALSE
+"MCM2","MCM2","Kelly","R03","G1/S",1,FALSE
+"MCM5","MCM5","Kelly","R03","G1/S",1,FALSE
+"MCM6","MCM6","Kelly","R03","G1/S",1,FALSE
+"MDH1","MDH1","Brunner + Aviner (pooled)","R01+R02","M/G1",1,FALSE
+"MIS18BP1","MIS18BP1","Kelly","R03","G2",1,FALSE
+"MKI67","MKI67","Kelly","R03","G2/M",1,FALSE
+"MTCO2P12","MT-CO2","Brunner + Aviner (pooled)","R01+R02","S",1,FALSE
+"MVP","MVP","Kelly","R03","G2/M",1,FALSE
+"NASP","NASP","Brunner + Aviner (pooled)","R01+R02","G1",1,FALSE
+"NOP56","NOP56","Lane","R15","G1/S",1,FALSE
+"NUP98","NUP98","Lane","R15","G1/S",1,FALSE
+"NUSAP1","NUSAP1","Kelly","R03","G2/M",1,FALSE
+"PALMD","PALMD","Lane","R15","S",1,FALSE
+"PCLAF","PCLAF","Kelly","R03","G2",1,FALSE
+"PCNA","PCNA","Brunner + Aviner (pooled)","R01+R02","S",1,FALSE
+"PFKM","PFKM","Brunner + Aviner (pooled)","R01+R02","M/G1",1,FALSE
+"PGK1","PGK1","Brunner + Aviner (pooled)","R01+R02","M/G1",1,FALSE
+"PHGDH","PHGDH","Brunner + Aviner (pooled)","R01+R02","M/G1",1,FALSE
+"PIF1","PIF1","Kelly","R03","G2/M",1,FALSE
+"PODXL","PODXL","Brunner + Aviner (pooled)","R01+R02","G1",1,FALSE
+"PRC1","PRC1","Kelly","R03","G2/M",1,FALSE
+"PTTG1","PTTG1","Kelly","R03","G2/M",1,FALSE
+"RBMX","RBMX","Lane","R15","G1",1,FALSE
+"RCC2","RCC2","Brunner + Aviner (pooled)","R01+R02","G2/M",1,FALSE
+"RRP1","RRP1","Lane","R15","G1/S",1,FALSE
+"SGO2","SGOL2","Kelly","R03","G2/M",1,FALSE
+"SLC16A1","SLC16A1","Brunner + Aviner (pooled)","R01+R02","S",1,FALSE
+"SLC25A3","SLC25A3","Brunner + Aviner (pooled)","R01+R02","S",1,FALSE
+"SMC4","SMC4","Kelly","R03","G2/M",1,FALSE
+"SPTAN1","SPTAN1","Brunner + Aviner (pooled)","R01+R02","G1",1,FALSE
+"SRPRB","SRPRB","Brunner + Aviner (pooled)","R01+R02","S",1,FALSE
+"SRRM2","SRRM2","Kelly","R03","G1",1,FALSE
+"SRSF10","SRSF10","Kelly","R03","G1",1,FALSE
+"SRSF2","SRSF2","Kelly","R03","G1",1,FALSE
+"SRSF3","SRSF3","Kelly","R03","G1",1,FALSE
+"SRSF5","SRSF5","Kelly","R03","G1",1,FALSE
+"STMN1","STMN1","Brunner + Aviner (pooled)","R01+R02","G1",1,FALSE
+"SUMO2","SUMO2","Brunner + Aviner (pooled)","R01+R02","G1",1,FALSE
+"TACC3","TACC3","Kelly","R03","G2/M",1,FALSE
+"TALDO1","TALDO1","Brunner + Aviner (pooled)","R01+R02","M/G1",1,FALSE
+"TARDBP","TARDBP","Brunner + Aviner (pooled)","R01+R02","G1",1,FALSE
+"TMSB10","TMSB10","Brunner + Aviner (pooled)","R01+R02","G2/M",1,FALSE
+"TMX1","TMX1","Brunner + Aviner (pooled)","R01+R02","S",1,FALSE
+"TPX2","TPX2","Kelly","R03","G2/M",1,FALSE
+"UBE2S","UBE2S","Kelly","R03","G2/M",1,FALSE
+"UNG","UNG","Brunner + Aviner (pooled)","R01+R02","S",1,FALSE
+"VDAC2","VDAC2","Lane","R15","G1/S",1,FALSE
+"XRN2","XRN2","Kelly","R03","G1",1,FALSE
+"YWHAH","YWHAH","Lane","R15","G1/S",1,FALSE

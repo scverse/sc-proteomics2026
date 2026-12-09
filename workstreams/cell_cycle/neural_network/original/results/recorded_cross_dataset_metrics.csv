@@ -1,0 +1,7 @@
+experiment,training data,balanced accuracy,note
+V1 on Brunner only,Brunner 70/15/15 split,1.0,35 test cells; logistic regression 0.976
+"Combined V1, Brunner cells","both datasets, joint split",0.921,34 test cells
+"Combined V1, scSIS cells","both datasets, joint split",0.746,56 test cells
+Frozen V5 → Brunner,trained on scSIS,0.377,405 proteins in the V5 vocabulary
+V5 transfer → Brunner,trained on scSIS (min-max layer),0.32,predicts no G1 at all
+Inverted V5 → scSIS,trained on Brunner,0.404,predicts no S at all; Brunner validation 0.892

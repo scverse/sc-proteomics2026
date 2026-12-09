@@ -1,0 +1,11 @@
+direction,scaling,model,balanced_accuracy,recall_G1,recall_S,recall_G2
+Brunner → scSIS,per-dataset,Logistic regression,0.4342159048680789,0.47692307692307695,0.008333333333333333,0.8173913043478261
+Brunner → scSIS,per-dataset,V1 dense MLP,0.45113154960981044,0.49230769230769234,0.155,0.7060869565217391
+Brunner → scSIS,per-dataset,"V5 protein-set, own panel (stable selection)",0.3844109996283909,0.23076923076923075,0.05000000000000001,0.8724637681159421
+Brunner → scSIS,source-fitted,Logistic regression,0.3333333333333333,0.0,0.0,1.0
+Brunner → scSIS,source-fitted,V1 dense MLP,0.3333333333333333,0.0,0.0,1.0
+scSIS → Brunner,per-dataset,Logistic regression,0.6486968527816306,0.8817204301075269,0.6829268292682927,0.38144329896907214
+scSIS → Brunner,per-dataset,V1 dense MLP,0.5871315620372699,0.9333333333333332,0.34146341463414637,0.48659793814432983
+scSIS → Brunner,per-dataset,"V5 protein-set, own panel (stable selection)",0.4867825720713698,0.8422939068100358,0.13008130081300814,0.48797250859106533
+scSIS → Brunner,source-fitted,Logistic regression,0.3333333333333333,1.0,0.0,0.0
+scSIS → Brunner,source-fitted,V1 dense MLP,0.3333333333333333,1.0,0.0,0.0
