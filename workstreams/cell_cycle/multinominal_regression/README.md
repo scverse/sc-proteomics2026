@@ -1,8 +1,5 @@
-# Multinomial-regression signatures and their validation (Fig. 2c, d)
-
-`original/` - Clara's scripts as supplied (`setwd(...)` points to her server; adapt it). `rewritten_for_preprint/` -
-`clara_signature_and_heatmaps.R` runs the same logic end to end (cached model fits) and writes the signature and the
-C/D matrices, which are included.
+# Multinomial-regression signatures and their validation
+Panel C and D of WP2 Figure
 
 ## Data required (NOT included - too large; download from the corresponding publications)
 - `Protein_scSiS_ultra1+ultra2_Filtered.parquet` - discovery set (signature fitting).
